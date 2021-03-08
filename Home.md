@@ -23,5 +23,7 @@ The error text "there is no TLS stream available" occurs *only* in libgit2/src/t
 the `#ifdefs` check compile-time constants `GIT_SECURE_TRANSPORT` and `GIT_OPENSSL` which are set by the first pass of `cmake ..` as it tests the build environment, so an error is set only if these constants are *not* defined. This suggests that the VersionControl addin is displaying the error message on Checkout with `http` or `https` protocols *not* because of a bug but because libgit2sharp.nativebinaries are being built without them.  
 
 A dis-assembly of `libgit2-6777db8.so` confirms that there is no call to `git_stransport_stream_new` or `git_open_ssl_stream_new`  
-I've not yet looked in detail into building the nuget package for LibGit2Sharp.Nativebinaries, and why (for example) `GIT_OPENSSL` is not set.  
-The `openssl 1.1.1j-1` package is definitely on my machine.
+I've not yet looked in detail into building the nuget package for LibGit2Sharp.Nativebinaries, and why (eg) `GIT_OPENSSL` is not being set.  
+The `openssl 1.1.1j-1` package is definitely on my machine.  
+
+@lytico - any suggestions?
