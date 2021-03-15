@@ -3,11 +3,11 @@ Welcome to the scrapbook wiki!
 Fails when checking out a repo which has submodules, with error   
 ``Version control operation failed: '/home/hwt/Projects/lg-nb' exists and is not an empty directory``
 
-Reproduction steps  
+**Reproduction steps**  
 
-Checkout a repo with a submodule (eg https://github.com/dotdevelop/libgit2sharp.nativebinaries )
+Checkout a repo with a submodule (eg https://github.com/dotdevelop/libgit2sharp.nativebinaries ) to local dir `Projects/lg-nb`  
 
-Actual behavior
+**Actual behavior**
 
     Checking out /home/hwt/Projects/lg-nb...
 
@@ -25,12 +25,16 @@ Actual behavior
     Version control operation failed: '/home/hwt/Projects/lg-nb' exists and is not an empty directory
 
 
+**Environment**
 
-Version of dotdevelop @bb090e816dbe
+dotdevelop @bb090e816dbe
 
-Operating system(s) tested; .NET runtime tested
+Operating system(s) tested:-  linuxmint, Arch  
+.NET runtime tested 3.1.12    
+.NET Core SDK Version: 3.1.406  
 
-Arch
-
-.NET Core SDK Version: 3.1.403
+**Notes**  
+  
+The top-level repo is cloned OK, and an empty directory ``Projects/libgit2`` created for the submodule  
+However, the error message refers to the top-level directory (``Projects/lg-nb``) rather than (``Projects/lg-nb/libgit2``) as the non-empty directory.  
 
