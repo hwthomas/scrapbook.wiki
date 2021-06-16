@@ -1,5 +1,6 @@
 Welcome to the scrapbook wiki! \  
-@lytico  After upgrading linuxmint, the current version of msbuild is 16.9.0.  Apart from that, mono and dotnet versions are as yours.  Building dotdevelop with msbuild 16.9.0 then results in 2 errors as follows \  
+@lytico  
+After upgrading linuxmint, the current version of msbuild is 16.9.0.  Apart from that, mono and dotnet versions are as yours.  Building dotdevelop with msbuild 16.9.0 then results in 2 errors as follows \  
   
 "/home/hwt/build/dotdevelop/main/Main.sln" (default target) (1) -> \  
 "/home/hwt/build/dotdevelop/main/src/addins/MonoDevelop.GtkCore/MonoDevelop.GtkCore.csproj" (default target) (69) -> \  
@@ -13,7 +14,7 @@ Welcome to the scrapbook wiki! \
   
 It would be good if this could be fixed, so that the wiki Build pages can be updated to work with the current debian/ubuntu repos \  
   
-On **Arch**, mono, msbuild and dotnet are the same as for debian/ubuntu, apart from dotnet sdk being 3.1.410 instead of 3.1.401.  Building dotnet with msbuild 16.9.0 then fails with 1 error as follows \  
+On **Archlinux**, mono msbuild and dotnet are the same as for debian/ubuntu, apart from dotnet sdk being 3.1.410 instead of 3.1.401.  Building dotnet with msbuild 16.9.0 then fails with 1 error as follows \  
   
 "/home/hwt/build/dotdevelop/main/Main.sln" (default target) (1) -> \  
 "/home/hwt/build/dotdevelop/main/src/core/MonoDevelop.Core/MonoDevelop.Core.csproj.metaproj" (default target) (2) -> \  
