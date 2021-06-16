@@ -1,5 +1,5 @@
 Welcome to the scrapbook wiki! \  
-@lytico  After upgrading linuxmint, the current version of msbuild is 16.9.0.  Apart from that, mono and dotnet versions are as yours.  This results in 2 errors as follows \  
+@lytico  After upgrading linuxmint, the current version of msbuild is 16.9.0.  Apart from that, mono and dotnet versions are as yours.  Building dotdevelop with msbuild 16.9.0 then results in 2 errors as follows \  
   
 "/home/hwt/build/dotdevelop/main/Main.sln" (default target) (1) -> \  
 "/home/hwt/build/dotdevelop/main/src/addins/MonoDevelop.GtkCore/MonoDevelop.GtkCore.csproj" (default target) (69) -> \  
@@ -11,6 +11,6 @@ Welcome to the scrapbook wiki! \
     131 Warning(s) \  
     2 Error(s) \  
   
-It would be good if this could be fixed, so that the wiki can be updated to work with the latest debian/ubuntu repos
+It would be good if this could be fixed, so that the wiki pages can be updated to work with the latest debian/ubuntu repos
 
 
