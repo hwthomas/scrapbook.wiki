@@ -12,9 +12,9 @@ After upgrading linuxmint, the current version of msbuild is 16.9.0.  Apart from
     131 Warning(s) \  
     2 Error(s) \  
   
-It would be good if this could be fixed, so that the wiki Build pages can be updated to work with the current debian/ubuntu repos \  
+It would be good if this could be fixed, then the wiki Build pages can be updated to work with the current debian/ubuntu repos    
   
-On **Archlinux**, mono msbuild and dotnet are the same as for debian/ubuntu, apart from dotnet sdk being 3.1.410 instead of 3.1.401.  Building dotnet with msbuild 16.9.0 then fails with 1 error as follows \  
+On latest **Archlinux**, mono msbuild and dotnet are the same as for debian/ubuntu, apart from dotnet sdk being 3.1.410 instead of 3.1.401.  Building dotnet with msbuild 16.9.0 then fails with 1 error as follows \  
   
 "/home/hwt/build/dotdevelop/main/Main.sln" (default target) (1) -> \  
 "/home/hwt/build/dotdevelop/main/src/core/MonoDevelop.Core/MonoDevelop.Core.csproj.metaproj" (default target) (2) -> \  
