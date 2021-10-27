@@ -1,7 +1,7 @@
 Welcome to the scrapbook wiki!
 
 The situation has progressed now with the latest versions of mono, msbuild, and .NET5.0
-On ubuntu 20.04 (and similarly on fedora34) the software environment is:-
+On ubuntu 20.04 (and similarly on fedora) the software environment is:-
 
     dotnet --info ...  
       host 5.0.11
