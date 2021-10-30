@@ -19,7 +19,7 @@ More complex netcoreapp3.1 projects can also be built and debugged successfully 
 
 For net5.0 projects, create a simple console project with ``dotnet new console --name=net50``.  When ``net50.csproj`` is loaded into dotdevelop, the ``net50/obj/project.assets.json`` file is overwritten, so that ``targets`` and ``frameworks`` entries are shown as ``.NETFramework, Version = v5.0`` instead of ``net5.0``.  However, with the project still loaded, if the original version of ``project.assets.json`` is copied back in, the project can be built without error.  Again, by making a soft link with ``ln -s net50.dll net50.exe`` the net 5.0 project can also be debugged as normal.  
 
-These results point to a number of areas for work, but it now seems that there is no intrinsic bar to running .NET5.0 projects in dotdevelop.
+These results point to a number of obvious areas for work, but it now seems that there is no intrinsic bar to running .NET5.0 projects in dotdevelop.
 
 
   
