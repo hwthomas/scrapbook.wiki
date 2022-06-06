@@ -18,7 +18,8 @@ to display the Target framework value.   Failure to evaluate these properties ap
 
 When a new NetCoreApp project is created in DotDevelop, a new `MSBuildProject p` is created asynchronously (`MonoDevelop.Projects.Extensions.ProjectTypeNode.cs #48`) and then evaluated `p.Evaluate ();  #71`.  Properties are evaluated in `MonoDevelop.Projects.MSBuild/MSBuildEvaluationContext.cs #556` and if code is then added to check when the property contains `GetTargetFrameworkIdentifier`, this can then be traced and eventually fails at `ResolveMember (#1034)` when the Key `GetTargetFrameworkIdenfifier` cannot be found in the Dictionary of cachedIntrinsicFunctions retrieved from the MSBuild static class `IntrinsicFunctions` (see https://github.com/dotnet/msbuild/blob/vs16.10/src/Build/Evaluation/IntrinsicFunctions.cs)  
 
-DotDevelop has been built with MSBuild Version 16.10, which (since version 
+DotDevelop has been built with MSBuild Version 16.10, which (since version vs16.7) contains `GetTargetFrameworkIdentifier`, so it appears that it *should* be there.  
+
 
   
 
