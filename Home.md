@@ -9,13 +9,19 @@ New DotDevelop Issue draft
 
 Some netcoreapp3.1 project Properties are not evaluated correctly
 
-If a netcoreapp3.1 project is created (either using DotDevelop "New Project" or via `dotnet new`), the TargetFrameworkIdentifier, TargetFrameworkVersion, and TargetFrameworkMoniker properties are not being evaluated, and instead retain their Unevaluated values such as    "([MSBuild]::GetTargetFrameworkIdentifier('$(TargetFramework)'))".  
+If a netcoreapp3.1 project is created (either using DotDevelop "New Project" or via `dotnet new`), the TargetFrameworkIdentifier, TargetFrameworkVersion, and TargetFrameworkMoniker properties are not being evaluated, and instead retain their Unevaluated values such as    `([MSBuild]::GetTargetFrameworkIdentifier('$(TargetFramework)'))`.  
 
 This can be seen by opening and selecting the project in Solution Explorer, right-clicking and selecting 'Options', then clicking on 'General'
-to display the Target framework value.  
-Failure to evaluate these properties appears to be behind a number of other current problems with `netcoreapp` and `net5.0+` projects in DotDevelop.  
+to display the Target framework value.   Failure to evaluate these properties appears to be behind a number of other current problems with `netcoreapp` and `net5.0+` projects in DotDevelop.  
   
 **Steps taken to debug the issue**  
 
+When a new NetCoreApp project is created in DotDevelop, a new `MSBuildProject p` is created asynchronously (`MonoDevelop.Projects.Extensions.ProjectTypeNode.cs #48`) and then evaluated `p.Evaluate ();  #71`.  Properties are evaluated in `MonoDevelop.Projects.MSBuild/MSBuildEvaluationContext.cs #556` and if code is then added to check when the property contains `GetTargetFrameworkIdentifier`, this can then be traced and eventually fails at `ResolveMember (#1034)` when the Key `GetTargetFrameworkIdenfifier` cannot be found in the Dictionary of cachedIntrinsicFunctions retrieved from the MSBuild static class `IntrinsicFunctions` (see https://github.com/dotnet/msbuild/blob/vs16.10/src/Build/Evaluation/IntrinsicFunctions.cs)  
+
+DotDevelop has been built with MSBuild Version 16.10, which (since version 
+
+  
+
+ 
 
 
