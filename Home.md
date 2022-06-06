@@ -5,7 +5,7 @@ This version of msbuild (16.10.1.31701) is run from a script in `/usr/bin` which
 dotnet also includes a later version of msbuild (16.11.0.36601) which can be invoked with `dotnet msbuild` (eg `dotnet msbuild -version`).
 Now that .net6.0 is released, `dotnet msbuild -version` prints msbuild version 17.0
 
-New DotDevelop Issue draft
+**New DotDevelop Issue draft**
 
 Some netcoreapp3.1 project Properties are not evaluated correctly
 
