@@ -23,11 +23,11 @@ Failure to evaluate these properties appears to be behind a number of other curr
   
 **Steps taken to debug the issue**  
 
-When a new NetCoreApp project is created in DotDevelop, a new `MSBuildProject p` is created asynchronously (`MonoDevelop.Projects.Extensions.ProjectTypeNode.cs #48`) and then evaluated `p.Evaluate ();  #71`.  Properties are evaluated in `MonoDevelop.Projects.MSBuild/MSBuildEvaluationContext.cs #556` and if code is then added to check when the property contains `GetTargetFrameworkIdentifier`, this can then be traced and eventually fails at `ResolveMember (#1034)` when the Key `GetTargetFrameworkIdenfifier` cannot be found in the `Dictionary cachedIntrinsicFunctions` retrieved from the MSBuild static class `IntrinsicFunctions` (see https://github.com/dotnet/msbuild/blob/vs16.10/src/Build/Evaluation/IntrinsicFunctions.cs)  
+When a new NetCoreApp project is created in DotDevelop, a new `MSBuildProject p` is created asynchronously (at `MonoDevelop.Projects.Extensions.ProjectTypeNode.cs #48`) and then evaluated (`p.Evaluate ();  at #71`).  Properties are evaluated in `EvaluateProperty` (`MonoDevelop.Projects.MSBuild/MSBuildEvaluationContext.cs #556`) and if the code is traced when the property value contains the string `GetTargetFrameworkIdentifier` it eventually fails at `ResolveMember (#1034)` when key value `GetTargetFrameworkIdenfifier` cannot be found in the `Dictionary cachedIntrinsicFunctions` retrieved from the MSBuild static class `IntrinsicFunctions` (see https://github.com/dotnet/msbuild/blob/vs16.10/src/Build/Evaluation/IntrinsicFunctions.cs)  
 
 DotDevelop has been built with MSBuild Version 16.10, which (since version vs16.7) contains `internal static string GetTargetFrameworkIdentifier (string tfm)`, so it appears that it *should* be there.  
 
-Next step will be to set up some simple test code to list all IntrinsicFunctions and see if/where any failures, etc occur.
+The next step is to set up some simple test code to list all IntrinsicFunctions and see if/where any failures, etc occur.
 
 
   
