@@ -11,12 +11,14 @@ Sorry not to have replied sooner, but I was away much longer than anticipated.
 
 **New DotDevelop Issue draft**
 
-Some netcoreapp3.1 project Properties are not evaluated correctly
+Some netcoreapp3.1 project Properties are not being evaluated correctly
 
 If a netcoreapp3.1 project is created (either using DotDevelop "New Project" or via `dotnet new`), the TargetFrameworkIdentifier, TargetFrameworkVersion, and TargetFrameworkMoniker properties are not being evaluated, and instead retain their Unevaluated values such as    `([MSBuild]::GetTargetFrameworkIdentifier('$(TargetFramework)'))`.  
 
 This can be seen by opening and selecting the project in Solution Explorer, right-clicking and selecting 'Options', then clicking on 'General'
-to display the Target framework value.   Failure to evaluate these properties appears to be behind a number of other current problems with `netcoreapp` and `net5.0+` projects in DotDevelop.  
+to display the Target framework value.   
+  
+Failure to evaluate these properties appears to be behind a number of other current problems with `netcoreapp` and `net5.0+` projects in DotDevelop.  
   
 **Steps taken to debug the issue**  
 
