@@ -29,7 +29,10 @@ DotDevelop has been built with MSBuild Version 16.10, which (since version vs16.
 
 **PR to extend 'NewProject' menus for net5.0+ projects**
 
-Extend menu limits for NETCoreApp projects so that net5.0+ TargetFrameworks can be created.  This also updates the `TargetFrameworkMoniker.ShortName` code so that netcoreapp2.1/3.1 differ from net5.0/6.0 (see https://docs.microsoft.com/en-us/dotnet/standard/frameworks#supported-target-frameworks)
+Extend menu limits for NETCoreApp projects so that net5.0+ TargetFrameworks can be created.  This also updates the `TargetFrameworkMoniker.GetShortFrameworkIdentifier` code so that netcoreapp2.1/3.1 differ from net5.0/6.0 (see https://docs.microsoft.com/en-us/dotnet/standard/frameworks#supported-target-frameworks).
+
+Note that although this allows net5.0+ projects to be selected, these do not currently work (see Issue #?)
+
 
   
 
