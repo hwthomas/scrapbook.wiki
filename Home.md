@@ -10,7 +10,7 @@ Sorry not to have replied sooner, but I was away *much* longer than anticipated.
 @gluckez I hope you've now been able to access the discord dotdevelop page.  
 
 I think that the most important area initially is getting DD to create/read in/build net5.0+ projects.  I've just opened Issue #74 which details one of the main problems preventing this happening.  Any help fixing this would be very welcome.  
-I've also submitted a small PR which extends the 'New Project' menus, etc so that net5.0+ TargetFrameworks can be selected, but net5.0+ projects don't yet work.
+I've also submitted a small PR which extends the 'New Project' menus, etc so that net5.0+ TargetFrameworks can be *selected*, (but don't yet progress beyond the project creation page).
 
 Although (on the discord page) @tommih has described https://github.com/roslynpad/roslynpad as a possible alternative, I think that MSBuild will be the main tool for some time (and it is being actively worked on for the latest net6.0/net7.0 frameworks - see https://github.com/dotnet/msbuild/) so getting a better understanding of this area of the DotDevelop code would still be my main priority.
 
