@@ -5,7 +5,11 @@ This version of msbuild (16.10.1.31701) is run from a script in `/usr/bin` which
 dotnet also includes a later version of msbuild (16.11.0.36601) which can be invoked with `dotnet msbuild` (eg `dotnet msbuild -version`).
 Now that .net6.0 is released, `dotnet msbuild -version` prints msbuild version 17.0
 
-Sorry not to have replied sooner, but I was away much longer than anticipated. 
+Sorry not to have replied sooner, but I was away *much* longer than anticipated.  
+
+@gluckez I hope you've been able to access the discord dotdevelop page.  
+
+I think that the most important area initially is getting DD to create/read in/build net5.0+ projects.  I've just opened Issue #74 which details one of the problems preventing this happening.  Any help fixing this would be very welcome. Although (on the discord page) @tommih has described https://github.com/roslynpad/roslynpad as a possible alternative, I think that MSBuild will be the main tool for some time (and it is being actively worked on for the latest net6.0/net7.0 
 
 
 
