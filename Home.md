@@ -11,22 +11,25 @@ Sorry not to have replied sooner, but I was away much longer than anticipated.
 
 **New DotDevelop Issue draft**
 
-Some NetCoreApp project Properties are not being evaluated correctly
+Some NETCoreApp project Properties are not being evaluated correctly
 
 If a netcoreapp3.1 project is created (either using DotDevelop "New Project" or via `dotnet new`), the `TargetFrameworkIdentifier`, `TargetFrameworkVersion`, and `TargetFrameworkMoniker` properties are not being evaluated, and instead retain their Unevaluated values such as    `([MSBuild]::GetTargetFrameworkIdentifier('$(TargetFramework)'))`.  
 
 This can be seen by opening and selecting the project in Solution Explorer, right-clicking and selecting 'Options', then clicking on 'General'
 to display the Target framework value.  
-Alternatively, set a breakpoint at `main/src/core/MonoDevelop.Core/MonoDevelop.Projects/DotNetProject.cs #2077` when reading in a NetCoreApp project, and use the debugger to examine `msproject.EvaluatedProperties [126]` etc.  
+Alternatively, set a breakpoint at `main/src/core/MonoDevelop.Core/MonoDevelop.Projects/DotNetProject.cs #2077` when reading in a NETCoreApp project, and use the debugger to examine `msproject.EvaluatedProperties [126]` etc.  
   
 Failure to evaluate these properties appears to be behind a number of other current problems with `netcoreapp` and `net5.0+` projects in DotDevelop.  
   
 **Steps taken to debug the issue**  
 
-When a new NetCoreApp project is created in DotDevelop, a new `MSBuildProject p` is created asynchronously (at MonoDevelop.Projects.Extensions.ProjectTypeNode.cs #48) and then evaluated (`p.Evaluate ();  at #71`).  Properties are evaluated in `EvaluateProperty` (MonoDevelop.Projects.MSBuild/MSBuildEvaluationContext.cs #556) and if the code is traced when the property value contains the string `GetTargetFrameworkIdentifier` it eventually fails at `ResolveMember (#1034)` when key value `GetTargetFrameworkIdenfifier` cannot be found in the `Dictionary cachedIntrinsicFunctions` retrieved from the MSBuild static class `IntrinsicFunctions` (see https://github.com/dotnet/msbuild/blob/vs16.10/src/Build/Evaluation/IntrinsicFunctions.cs)  
+When a new NETCoreApp project is created in DotDevelop, a new `MSBuildProject p` is created asynchronously (at MonoDevelop.Projects.Extensions.ProjectTypeNode.cs #48) and then evaluated (`p.Evaluate ();  at #71`).  Properties are evaluated in `EvaluateProperty` (MonoDevelop.Projects.MSBuild/MSBuildEvaluationContext.cs #556) and if the code is traced when the property value contains the string `GetTargetFrameworkIdentifier` it eventually fails at `ResolveMember (#1034)` when key value `GetTargetFrameworkIdenfifier` cannot be found in the `Dictionary cachedIntrinsicFunctions` retrieved from the MSBuild static class `IntrinsicFunctions` (see https://github.com/dotnet/msbuild/blob/vs16.10/src/Build/Evaluation/IntrinsicFunctions.cs)  
 
-DotDevelop has been built with MSBuild Version 16.10, which (since version vs16.7) contains `internal static string GetTargetFrameworkIdentifier (string tfm)`, so it appears that it *should* be there.  
+DotDevelop has been built with MSBuild Version 16.10, which (since version vs16.7) contains `internal static string GetTargetFrameworkIdentifier (string tfm)`, so it appears that it *should* be there. 
 
+**PR to extend 'NewProject' menus for net5.0+ projects**
+
+Extend menu limits for NETCoreApp projects so that net5.0+ TargetFrameworks can be created.  This also updates the `TargetFrameworkMoniker.ShortName` code so that netcoreapp2.1/3.1 differ from net5.0/6.0 (see 
 
   
 
