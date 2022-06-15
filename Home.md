@@ -24,7 +24,7 @@ This updates the urls to from git:// to https:// which works correctly
 
 **New DotDevelop Issue draft**
 
-Some NETCoreApp project Properties are not being evaluated correctly
+NETCoreApp projects: some project Properties are not being evaluated
 
 If a netcoreapp3.1 project is created (either using DotDevelop "New Project" or via `dotnet new`), the `TargetFrameworkIdentifier`, `TargetFrameworkVersion`, and `TargetFrameworkMoniker` properties are not being evaluated, and instead retain their Unevaluated values such as    `([MSBuild]::GetTargetFrameworkIdentifier('$(TargetFramework)'))`.  
 
