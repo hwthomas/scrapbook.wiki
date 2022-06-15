@@ -5,12 +5,12 @@ This version of msbuild (16.10.1.31701) is run from a script in `/usr/bin` which
 dotnet also includes a later version of msbuild (16.11.0.36601) which can be invoked with `dotnet msbuild` (eg `dotnet msbuild -version`).
 Now that .net6.0 is released, `dotnet msbuild -version` prints msbuild version 17.0
 
-Sorry not to have replied sooner, but I was away *much* longer than anticipated.  
+Sorry not to have replied sooner, but I was away much longer than expected.  
 
-@gluckez I hope you've now been able to access the discord dotdevelop page.  
+@gluckez I hope you've now been able to access the discord dotdevelop page. Porting the UI to gtk3 is certainly one of the long-term aims of DotDevelop, but perhaps a vary ambitious one at this stage? Quite a lot of the more recent UI has already been written using Xwt, which, as well as the current Gtk2 backend, has backends for Gtk3 (see https://github.com/dotdevelop/xwt) and GtkSharp (https://github.com/GtkSharp/GtkSharp),  so this could be an easier starting point?
 
 I think that the most important area initially is getting DD to create/read in/build net5.0+ projects.  I've just opened Issue #74 which details one of the main problems preventing this happening.  Any help fixing this would be very welcome.  
-I've also submitted a small PR which extends the 'New Project' menus, etc so that net5.0+ TargetFrameworks can be *selected*, (but don't yet progress beyond the project creation page).
+I've also submitted a small PR which extends the 'New Project' menus, etc so that net5.0+ TargetFrameworks can be *selected*, (but don't yet progress beyond the project creation page!).
 
 Although (on the discord page) @tommih has described https://github.com/roslynpad/roslynpad as a possible alternative, I think that MSBuild will be the main tool for some time (and it is being actively worked on for the latest net6.0/net7.0 frameworks - see https://github.com/dotnet/msbuild/) so getting a better understanding of this area of the DotDevelop code would still be my main priority.
 
