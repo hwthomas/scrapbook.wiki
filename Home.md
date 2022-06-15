@@ -17,7 +17,7 @@ Although (on the discord page) @tommih has described https://github.com/roslynpa
 
 **Update submodule URLs to fix build**  
 
-The command `git submodule update --init --recursive` (Makefile #37) fails due to (recent?) changes in GitHub.  
+The command `git submodule update --init --recursive` (Makefile #37) fails (due to recent changes in GitHub?)  
 This updates the urls to from git:// to https:// which works correctly  
 
 
