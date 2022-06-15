@@ -15,6 +15,12 @@ I've also submitted a small PR which extends the 'New Project' menus, etc so tha
 Although (on the discord page) @tommih has described https://github.com/roslynpad/roslynpad as a possible alternative, I think that MSBuild will be the main tool for some time (and it is being actively worked on for the latest net6.0/net7.0 frameworks - see https://github.com/dotnet/msbuild/) so getting a better understanding of this area of the DotDevelop code would still be my main priority.
 
 
+**Update submodule URLs to fix build**  
+
+The command `submodule update --init --recursive` fails due to changes in GitHub.  
+This updates the urls to from git:// to https:// which works correctly  
+
+
 
 **New DotDevelop Issue draft**
 
