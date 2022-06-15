@@ -30,7 +30,7 @@ Failure to evaluate these properties appears to be behind a number of other curr
 
 When a new NETCoreApp project is created in DotDevelop, a new `MSBuildProject p` is created asynchronously (at MonoDevelop.Projects.Extensions.ProjectTypeNode.cs #48) and then evaluated (`p.Evaluate ();  at #71`).  Properties are evaluated in `EvaluateProperty` (MonoDevelop.Projects.MSBuild/MSBuildEvaluationContext.cs #556) and if the code is traced when the property value contains the string `GetTargetFrameworkIdentifier` it eventually fails at `ResolveMember (#1034)` when key value `GetTargetFrameworkIdenfifier` cannot be found in the `Dictionary cachedIntrinsicFunctions` retrieved from the MSBuild static class `IntrinsicFunctions` (see https://github.com/dotnet/msbuild/blob/vs16.10/src/Build/Evaluation/IntrinsicFunctions.cs)  
 
-DotDevelop has been built with MSBuild Version 16.10, which (since version vs16.7) contains `internal static string GetTargetFrameworkIdentifier (string tfm)`, so it appears that it *should* be there. 
+DotDevelop has been built with MSBuild Version 16.10, which (since version vs16.7) contains `internal static string GetTargetFrameworkIdentifier (string tfm)`, so it appears that it *should* be there. `main/src/core/MonoDevelop.Core/MonoDevelop.Core.csproj` has the correct HintPath for `Microsoft.Build.dll`, but perhaps an earlier version is being picked up from somewhere?
 
 **PR to extend 'NewProject' menus for net5.0+ projects**
 
