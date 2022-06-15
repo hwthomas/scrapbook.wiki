@@ -36,9 +36,9 @@ When a new NETCoreApp project is created in DotDevelop, a new `MSBuildProject p`
 
 DotDevelop has been built with MSBuild Version 16.10, which (since version vs16.7) contains `internal static string GetTargetFrameworkIdentifier (string tfm)`, so it appears that it *should* be there. `main/src/core/MonoDevelop.Core/MonoDevelop.Core.csproj` has the correct HintPath for `Microsoft.Build.dll`, but perhaps an earlier version is being picked up from somewhere?
 
-**PR to extend 'NewProject' menus for net5.0+ projects**
+**Extend 'New Project' menus for net5.0+ projects**
 
-Extend menu limits for NETCoreApp projects so that net5.0+ TargetFrameworks can be created.  This also updates the `TargetFrameworkMoniker.GetShortFrameworkIdentifier` code so that netcoreapp2.1/3.1 differ from net5.0/6.0 (see https://docs.microsoft.com/en-us/dotnet/standard/frameworks#supported-target-frameworks).
+Extend menu limits for NETCoreApp projects so that net5.0+ TargetFrameworks can be created.  This also updates the `TargetFrameworkMoniker.GetShortFrameworkIdentifier` code so that netcoreapp2.1/3.1 differ from net5.0/6.0+ (see https://docs.microsoft.com/en-us/dotnet/standard/frameworks#supported-target-frameworks).
 
 Note that although this allows net5.0+ projects to be selected, these do not currently work (see Issue #?)
 
