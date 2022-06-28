@@ -8,10 +8,6 @@ Checks on markdown formatting
 **bold** text with inline `code` fragment.  End line with 2 spaces  
 To get a newline
 
-Update MSBuildEvaluationContext to cache `IntrinsicFunctions` from Microsoft.Build.dll
+Looking at the history of the MonoDevelop InstrinsicFunctions (https://github.com/dotdevelop/dotdevelop/commits/main/main/src/core/MonoDevelop.Core/MonoDevelop.Projects.MSBuild/IntrinsicFunctions.cs) they were re-imported from MSBuild on Sep 22 2017 and remained unchanged until a extra function `String::Copy` was added in `IntrinsicFunctions.Extensions.cs` at the same time that the `cachedIntrinsicFunctions` Dictionary was added on Sep 18 2019, just before Microsoft stopped supporting MonoDevelop.  As far as I can tell, this `Copy` function is not called anywhere in the MonoDevelop code, and as it hasn't found its way into the dotnet/msbuild IntrinsicFunctions either, I've left it out of the code for `IntrinsicFunctions` in the PR (by deleting `IntrinsicFunctions.Extensions.cs`).  
 
-This fixes Issue 75
-
-The existing code for `IntrinsicFunctions` (in `main/src/core/MonoDevelop.Core/MonoDevelop.Projects.MSBuild`) is a local implementation of the functions in Microsoft.Build, but is now very much out-of-date, and many of the functions which are used to evaluate newer project properties are not implemented.
-
-It is referenced preferentially during the property evaluations (rather than the Microsoft.Build.dll referenced in the csproj file), and this causes the property evaluations to fail.  Updating the code so that the Dictionary `cachedIntrinsicFunctions` is created dynamically at runtime from the current `Microsoft.Build.dll` fixes the problem, and all project properties now evaluate correctly.
+The only other approach to caching at runtime was to re-import the current `dotnet/msbuild/IntrinsicFunctions` you referenced (which haven't changed since the `vs16.9` branch)
