@@ -4,6 +4,6 @@ The mono version of msbuild (16.10.1.31701) is run from a script in `/usr/bin` w
 dotnet also includes a later version of msbuild (16.11.0.36601) which can be invoked with `dotnet msbuild` (eg `dotnet msbuild -version`).
 Now that .net6.0 is released, `dotnet msbuild -version` prints msbuild version 17.0  
 
-I couldn't agree more!  However, what *might* once have been a clean interface to all the external tools (msbuild, nuget, git, nunit etc) has deteriorated over the years, and now has
+I couldn't agree more!  However, what *might* once have been a clean interface between the MonoDevelop GUI (which I still like) and all the external tools (msbuild, nuget, git, nunit etc) has deteriorated over the years, and is probably now unmaintainable. 
    
   
