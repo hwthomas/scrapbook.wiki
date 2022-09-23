@@ -8,4 +8,9 @@ New Project Wizard hangs when creating a new `.net5.0` or `.net6.0` project
 
 **Steps to reproduce**  
 
-From File=>New_Solution page, choose a `.NET Core App` template for the new project 
+From File=>New_Solution page, choose a `.NET Core App` template for the new project, and click `Next`  
+Select `.net5.0` or `.net6.0` for the target framework and click `Next`  
+Fill in Project and Solution name and click `Create`  
+
+
+ 
