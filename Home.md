@@ -28,9 +28,11 @@ the `Previous` button is still active, and the Project Wizard can then be cancel
 
 Extend SupportedSDK list and add Sdk5.0/6.0 templates  
 
--- Extend SupportedSDK list
--- Add Sdk5.0/6.0 templates to MonoDevelop.DotnetCore.addin.xml and MonoDevelop.ASpNetCore.addin.xml  
+- Extend SupportedSDK list  
+
+- Add Sdk5.0/6.0 templates to MonoDevelop.DotnetCore.addin.xml and MonoDevelop.ASpNetCore.addin.xml  
   
-this allows net5.0 and net6.0 projects to be created
+This allows net5.0 and net6.0 projects to be created
     
-These template updates  were overlooked in the menu limit changes in PR#76
+These template updates  were overlooked in the menu limit changes in PR#76  
+Note that the new projects cannot yet be saved (see new Issue #91)
