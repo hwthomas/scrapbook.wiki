@@ -4,6 +4,8 @@ The mono version of msbuild (16.10.1.31701) is run from a script in `/usr/bin` w
 dotnet also includes a later version of msbuild (16.11.0.36601) which can be invoked with `dotnet msbuild` (eg `dotnet msbuild -version`).
 Now that .net6.0 is released, `dotnet msbuild -version` prints msbuild version 17.0  
 
+**Issue #89**
+
 New Project Wizard hangs when creating a new `.net5.0` or `.net6.0` project  
 
 **Steps to reproduce**  
