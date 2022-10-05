@@ -14,5 +14,16 @@ From File=>New_Solution page, choose a `.NET Core App` template for the new proj
 Select `.net5.0` or `.net6.0` for the target framework and click `Next`  
 Fill in Project and Solution name and click `Create`  
 
+**Result**
+
+New Project Wizard hangs, and an exception is raised :-  
+
+    ERROR [2022-10-05 12:32:37Z]: An unhandled exception has occurred. Terminating MonoDevelop? False
+    System.ApplicationException: No template found matching condition 'UseNetCore20=true'.
+      at MonoDevelop.Ide.Projects.NewProjectDialogController.GetTemplateForProcessing () [0x0003d] in <dfac33752c73413e9f1a906d0ec277fd>:0  
+
+the `Previous` button is still active, and the Project Wizard can then be cancelled. 
+
+
 
  
