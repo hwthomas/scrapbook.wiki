@@ -22,7 +22,10 @@ New Project Wizard hangs, and an exception is raised :-
     System.ApplicationException: No template found matching condition 'UseNetCore20=true'.
       at MonoDevelop.Ide.Projects.NewProjectDialogController.GetTemplateForProcessing () [0x0003d] in <dfac33752c73413e9f1a906d0ec277fd>:0  
 
-the `Previous` button is still active, and the Project Wizard can then be cancelled. 
+the `Previous` button is still active, and the Project Wizard can then be cancelled.  
+
+**PR #90**
+
 
 
 
