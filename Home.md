@@ -23,16 +23,21 @@ New Project Wizard hangs, and an exception is raised :-
       at MonoDevelop.Ide.Projects.NewProjectDialogController.GetTemplateForProcessing () [0x0003d] in <dfac33752c73413e9f1a906d0ec277fd>:0  
 
 the `Previous` button is still active, and the Project Wizard can then be cancelled.  
+  
+The exception is raised because there are currently no templates to match .net5.0 or .net6.0 frameworks
 
 **PR #90**  
 
 Extend SupportedSDK list and add Sdk5.0/6.0 templates  
 
-- Extend SupportedSDK list  
+Based on commit @  (url) which dealt with extending netcoreapp3.0 to netcoreapp3.1 templates..
+
+- Extend SupportedSDK lists in ProjectTemplateWizard, TemplateStringTagProvider, etc
 
 - Add Sdk5.0/6.0 templates to MonoDevelop.DotnetCore.addin.xml and MonoDevelop.ASpNetCore.addin.xml  
   
 This allows net5.0 and net6.0 projects to be created
     
-These template updates  were overlooked in the menu limit changes in PR#76  
-Note that the new projects cannot yet be saved (see new Issue #91)
+These template updates  were overlooked in the menu limit changes in PR#76 
+ 
+Note that the new projects cannot yet be saved (see ongoing Issue #79)
