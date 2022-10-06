@@ -30,7 +30,7 @@ The exception is raised because there are currently no templates to match .net5.
 
 Extend SupportedSDK list and add Sdk5.0/6.0 templates  
 
-Based on commit @  (url) which dealt with extending netcoreapp3.0 to netcoreapp3.1 templates..
+Guided by commit d844bc765c  (https://github.com/dotdevelop/dotdevelop/commit/d844bc765c)) which dealt with extending netcoreapp3.0 to netcoreapp3.1 templates, this PR...
 
 - Extend SupportedSDK lists in ProjectTemplateWizard, TemplateStringTagProvider, etc
 
