@@ -30,11 +30,11 @@ The exception is raised because there are currently no templates to match .net5.
 
 Extend SupportedSDK list and add Sdk5.0/6.0 templates  
 
-Guided by commit d844bc765c  (https://github.com/dotdevelop/dotdevelop/commit/d844bc765c)) which dealt with extending netcoreapp3.0 to netcoreapp3.1 templates, this PR...
+Guided by commit `d844bc765c`  (https://github.com/dotdevelop/dotdevelop/commit/d844bc765c)) which dealt with extending netcoreapp3.0 to netcoreapp3.1 templates, this PR...
 
-- Extend SupportedSDK lists in ProjectTemplateWizard, TemplateStringTagProvider, etc
+- Extends SupportedSDK lists in ProjectTemplateWizard, TemplateStringTagProvider, etc
 
-- Add Sdk5.0/6.0 templates to MonoDevelop.DotnetCore.addin.xml and MonoDevelop.ASpNetCore.addin.xml  
+- Adds Sdk5.0/6.0 templates to MonoDevelop.DotnetCore.addin.xml and MonoDevelop.ASpNetCore.addin.xml  
   
 This allows net5.0 and net6.0 projects to be created
     
