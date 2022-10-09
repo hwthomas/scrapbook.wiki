@@ -36,8 +36,8 @@ Guided by commit `d844bc765c`  (https://github.com/dotdevelop/dotdevelop/commit/
 
 - Adds Sdk5.0/6.0 templates to MonoDevelop.DotnetCore.addin.xml and MonoDevelop.ASpNetCore.addin.xml  
   
-This allows net5.0 and net6.0 projects to be created
+This allows net5.0 and net6.0 projects to be created, and fixes Issue #89
     
-These template updates  were overlooked in the menu limit changes in PR#76 
+These template updates  were overlooked in the menu limit changes in PR #76 
  
 Note that the new projects cannot yet be saved (see ongoing Issue #79)
