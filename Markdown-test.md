@@ -1,4 +1,7 @@
-Checks on markdown formatting
+Checks on markdown formatting  
+
+For a more complete guide (for github flavour markdown) see https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet  
+
 # Header 1
 ## header 2
 ### header 3
