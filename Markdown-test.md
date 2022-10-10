@@ -8,4 +8,11 @@ Checks on markdown formatting
 **bold** text with inline `code` fragment.  End line with 2 spaces  
 To get a newline
 
-Looking ....
+**Bullet points**  
+
+- Point 1
+- Point 2...  
+
+
+
+More ....
