@@ -8,6 +8,8 @@ if `dotnet-sdk-5.0` is installed, `dotnet msbuild --version` prints `MSBuild ver
 
 if `dotnet-sdk-6.0` is installed, `dotnet msbuild --version` prints `MSBuild version 17.0.0 for .NET`
 
+
+
 Property evaluation fails when net6.0+ installed
 
 With `dotnet-sdk-6.0` or `dotnet-sdk-7.0` installed, evaluating property `MSBuildVersion` fails (multiple times) with:-    
