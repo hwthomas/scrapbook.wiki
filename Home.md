@@ -10,9 +10,9 @@ if `dotnet-sdk-6.0` is installed, `dotnet msbuild --version` prints `MSBuild ver
 
 
 
-Property evaluation fails when net6.0+ installed
+Project property evaluation fails when net6.0+ installed
 
-With `dotnet-sdk-6.0` or `dotnet-sdk-7.0` installed, evaluating property `$(MSBuildVersion)` fails (multiple times) with:-    
+With `dotnet-sdk-6.0` or `dotnet-sdk-7.0` installed, evaluating property `$(MSBuildVersion)` fails (multiple times) when opening any `netcoreapp` project with:-    
 
     ERROR [2022-12-10 10:22:37Z]: MSBuild property evaluation failed: [MSBuild]::VersionGreaterThanOrEquals($(MSBuildVersion), '17.0')  
     System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.FormatException:  
