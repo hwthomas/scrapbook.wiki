@@ -36,4 +36,7 @@ To get a newline
 - Or minuses
 + Or pluses
 
+Embedded reference [link to scrapbook wiki](https://github.com/hwthomas/scrapbook/wiki)  
+
+
 More...
