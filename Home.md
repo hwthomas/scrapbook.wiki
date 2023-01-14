@@ -8,3 +8,10 @@ if `dotnet-sdk-5.0` is installed, `dotnet msbuild --version` prints `MSBuild ver
 
 if `dotnet-sdk-6.0` is installed, `dotnet msbuild --version` prints `MSBuild version 17.0.0 for .NET`  
 
+Issue #104?
+
+Non-fatal exceptions thrown when running dotdevelop  
+
+Steps taken to reproduce the issue  
+
+Start the latest version of dotdevelop from the command line with `mono main/build/bin/MonoDevelop.exe --no-redirect`
