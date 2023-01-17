@@ -24,7 +24,7 @@ When starting dotdevelop the following startup messages are produced
     INFO [2023-01-16 15:53:26Z]: Add-in loaded: MonoDevelop.Deployment.Linux
     INFO [2023-01-16 15:53:27Z]: Updating Welcome Page from 'http://software.xamarin.com/Service/News'.
 
-There are then 27 `MEF discovery errors` of the form:-  
+There are then multiple `MEF discovery errors` of the form:-  
 
     INFO [2023-01-16 15:53:27Z]: MEF discovery error
     Microsoft.VisualStudio.Composition.PartDiscoveryException: Failure while scanning type
@@ -32,7 +32,7 @@ There are then 27 `MEF discovery errors` of the form:-
       ---> System.TypeLoadException: Parent class failed to load, due to: ...
     --- End of inner exception stack trace ---
     
-These `MEF discovery errors` are followed by 20 `MEF composition errors` of the form:-
+These `MEF discovery errors` are followed by a similar number of `MEF composition errors` of the form:-
 
     INFO [2023-01-16 15:53:27Z]: MEF composition error:
     Microsoft.CodeAnalysis.Editor.VisualBasic.ExtractMethod.ExtractMethodCommandHandler.ctor(renameService):
