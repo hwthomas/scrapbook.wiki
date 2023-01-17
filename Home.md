@@ -10,7 +10,7 @@ if `dotnet-sdk-6.0` is installed, `dotnet msbuild --version` prints `MSBuild ver
 
 Issue #104?
 
-Errors in vs-editor-api code when running dotdevelop 
+Errors in `vs-editor-api` code when running dotdevelop 
 
 When starting dotdevelop the following startup messages are produced  
 
