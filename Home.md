@@ -49,7 +49,5 @@ Note that in `main/external/vs-editor-api/README.md` it states -
     
     its intended to compile, NOT TO WORK at this time
     
-    it contains Microsoft Visual Studio Editor API resolved over Mono.Xwt-Stubs
-
-
+    it contains Microsoft Visual Studio Editor API resolved over Mono.Xwt-Stubs  
 
