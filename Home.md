@@ -42,6 +42,22 @@ Microsoft.VisualStudio.Composition.PartDiscoveryException: Failure while scannin
 ```
 
 These `MEF discovery errors` are followed by a similar number of `MEF composition errors` of the form:-
+
+```
+INFO [2023-01-19 17:10:03Z]: MEF composition error: Microsoft.CodeAnalysis.Editor.Implementation.CodeActions.CodeActionEditHandlerService.ctor(renameService): expected exactly 1 export matching constraints:
+    Contract name: Microsoft.CodeAnalysis.Editor.IInlineRenameService
+    TypeIdentityName: Microsoft.CodeAnalysis.Editor.IInlineRenameService
+but found 0.
+INFO [2023-01-19 17:10:03Z]: MEF composition error: Microsoft.CodeAnalysis.Editor.Implementation.CodeActions.CodeActionEditHandlerService.ctor(previewService): expected exactly 1 export matching constraints:
+    Contract name: Microsoft.CodeAnalysis.Editor.IPreviewFactoryService
+    TypeIdentityName: Microsoft.CodeAnalysis.Editor.IPreviewFactoryService
+but found 0.
+INFO [2023-01-19 17:10:03Z]: MEF composition error: Microsoft.CodeAnalysis.Editor.Implementation.Peek.PeekableItemSourceProvider.ctor(peekResultFactory): expected exactly 1 export matching constraints:
+    Contract name: Microsoft.VisualStudio.Language.Intellisense.IPeekResultFactory
+    TypeIdentityName: Microsoft.VisualStudio.Language.Intellisense.IPeekResultFactory
+but found 0.
+```
+
 ```
 INFO [2023-01-16 15:53:27Z]: MEF composition error:
 Microsoft.CodeAnalysis.Editor.VisualBasic.ExtractMethod.ExtractMethodCommandHandler.ctor(renameService):
