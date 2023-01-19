@@ -26,13 +26,21 @@ INFO [2023-01-16 15:53:26Z]: Add-in loaded: MonoDevelop.Deployment.Linux
 INFO [2023-01-16 15:53:27Z]: Updating Welcome Page from 'http://software.xamarin.com/Service/News'.
 ```
 There are then multiple `MEF discovery errors` of the form:-  
+
 ```
-INFO [2023-01-16 15:53:27Z]: MEF discovery error
-Microsoft.VisualStudio.Composition.PartDiscoveryException: Failure while scanning type
-  "Microsoft.VisualStudio.Imaging.ActualHighContrastConverter".
-  ---> System.TypeLoadException: Parent class failed to load, due to: ...
---- End of inner exception stack trace ---
-```   
+INFO [2023-01-17 16:42:35Z]: MEF discovery error
+Microsoft.VisualStudio.Composition.PartDiscoveryException: Failure while scanning type "Microsoft.VisualStudio.Imaging.ActualHighContrastConverter". ---> System.TypeLoadException: Parent class failed to load, due to: Generic Type Definition failed to init, due to: Could not resolve type with token 010000e8 from typeref (expected class 'System.Windows.Data.IMultiValueConverter' in assembly 'PresentationFramework, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35') assembly:PresentationFramework, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35 type:System.Windows.Data.IMultiValueConverter member:(null) assembly:/home/hwt/build/dd-dd/main/build/bin/Microsoft.VisualStudio.Utilities.dll type:MultiValueConverter`3 member:(null) assembly:/home/hwt/build/dd-dd/main/build/bin/Microsoft.VisualStudio.Utilities.dll type:MultiValueConverter`3 member:(null)
+  at (wrapper managed-to-native) System.RuntimeType.GetMethodsByName_native(System.RuntimeType,intptr,System.Reflection.BindingFlags,System.RuntimeType/MemberListType)
+  at System.RuntimeType.GetMethodsByName (System.String name, System.Reflection.BindingFlags bindingAttr, System.RuntimeType+MemberListType listType, System.RuntimeType reflectedType) [0x0001b] in <282c4228012f4f3d96bdf0f2b2dea837>:0 
+  at System.RuntimeType.GetMethodCandidates (System.String name, System.Reflection.BindingFlags bindingAttr, System.Reflection.CallingConventions callConv, System.Type[] types, System.Int32 genericParamCount, System.Boolean allowPrefixLookup) [0x00010] in <282c4228012f4f3d96bdf0f2b2dea837>:0 
+  at System.RuntimeType.GetMethods (System.Reflection.BindingFlags bindingAttr) [0x00000] in <282c4228012f4f3d96bdf0f2b2dea837>:0 
+  at Microsoft.VisualStudio.Composition.AttributedPartDiscoveryV1.CreatePart (System.Type partType, System.Boolean typeExplicitlyRequested) [0x0005b] in <40e96ef4b67e43a4a43b85e33e486a92>:0 
+  at Microsoft.VisualStudio.Composition.PartDiscovery+CombinedPartDiscovery.CreatePart (System.Type partType, System.Boolean typeExplicitlyRequested) [0x00020] in <40e96ef4b67e43a4a43b85e33e486a92>:0 
+  at Microsoft.VisualStudio.Composition.PartDiscovery+<>c__DisplayClass29_0.<CreateDiscoveryBlockChain>b__0 (System.Type type) [0x00000] in <40e96ef4b67e43a4a43b85e33e486a92>:0 
+   --- End of inner exception stack trace ---
+
+```
+
 These `MEF discovery errors` are followed by a similar number of `MEF composition errors` of the form:-
 ```
 INFO [2023-01-16 15:53:27Z]: MEF composition error:
