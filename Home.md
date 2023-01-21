@@ -56,15 +56,7 @@ INFO [2023-01-19 17:10:03Z]: MEF composition error: Microsoft.CodeAnalysis.Edito
     TypeIdentityName: Microsoft.CodeAnalysis.Editor.IInlineRenameService
 but found 0.
 ```
-
-```
-INFO [2023-01-16 15:53:27Z]: MEF composition error:
-Microsoft.CodeAnalysis.Editor.VisualBasic.ExtractMethod.ExtractMethodCommandHandler.ctor(renameService):
-  expected exactly 1 export matching constraints:
-  Contract name: Microsoft.CodeAnalysis.Editor.IInlineRenameService
-  TypeIdentityName: Microsoft.CodeAnalysis.Editor.IInlineRenameService
-but found 0.    
-```    
+ 
 These all originate from calls from `main/src/core/MonoDevelop.Ide/MonoDevelop.Ide.Composition/CompositionManager.cs`
 
 Note that in `main/external/vs-editor-api/README.md` it states - 
