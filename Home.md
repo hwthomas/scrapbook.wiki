@@ -20,7 +20,7 @@ Issue #104?
 
 Errors in `vs-editor-api` code when running dotdevelop 
 
-When starting dotdevelop the following startup messages are produced  
+When starting dotdevelop the following startup messages are produced (among others)  
  
 ```
 oeDEBUG :: CompositionManager :: INIT-addins-start
