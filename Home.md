@@ -33,7 +33,7 @@ INFO [2023-01-16 15:53:25Z]: Creating MEF composition from runtime
 INFO [2023-01-16 15:53:26Z]: Add-in loaded: MonoDevelop.Deployment.Linux
 INFO [2023-01-16 15:53:27Z]: Updating Welcome Page from 'http://software.xamarin.com/Service/News'.
 ```
-The MEF composition above is created as an asynchronous task `CreateRuntimeCompositionFromDiscovery` in file    
+The MEF composition above is created by an asynchronous task `CreateRuntimeCompositionFromDiscovery` in file    
 `main/src/core/MonoDevelop.Ide/MonoDevelop.Ide.Composition/CompositionManager.cs`
   
 and as it runs multiple `MEF discovery errors` are reported of the form:-  
