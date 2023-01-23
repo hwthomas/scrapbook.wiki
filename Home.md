@@ -33,10 +33,10 @@ INFO [2023-01-16 15:53:25Z]: Creating MEF composition from runtime
 INFO [2023-01-16 15:53:26Z]: Add-in loaded: MonoDevelop.Deployment.Linux
 INFO [2023-01-16 15:53:27Z]: Updating Welcome Page from 'http://software.xamarin.com/Service/News'.
 ```
-The MEF composition above is created as an asynchronous service within file    
+The MEF composition above is created as an asynchronous task `CreateRuntimeCompositionFromDiscovery` in file    
 `main/src/core/MonoDevelop.Ide/MonoDevelop.Ide.Composition/CompositionManager.cs`
   
-and as it starts multiple `MEF discovery errors` are reported of the form:-  
+and as it runs multiple `MEF discovery errors` are reported of the form:-  
 
 ```
 INFO [2023-01-17 16:42:35Z]: MEF discovery error
@@ -59,9 +59,6 @@ INFO [2023-01-19 17:10:03Z]: MEF composition error: Microsoft.CodeAnalysis.Edito
     TypeIdentityName: Microsoft.CodeAnalysis.Editor.IInlineRenameService
 but found 0.
 ```
- 
-These all originate from calls from `main/src/core/MonoDevelop.Ide/MonoDevelop.Ide.Composition/CompositionManager.cs`
-
 Note that in `main/external/vs-editor-api/README.md` it states - 
 ``` 
 # WARNING! THIS BRANCH IS A STUB
