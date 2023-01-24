@@ -59,6 +59,20 @@ INFO [2023-01-19 17:10:03Z]: MEF composition error: Microsoft.CodeAnalysis.Edito
     TypeIdentityName: Microsoft.CodeAnalysis.Editor.IInlineRenameService
 but found 0.
 ```
+
+After these errors, there is a message that the CompositionManager has been initialised...
+```
+INFO [2023-01-24 11:45:06Z]: Service MonoDevelop.Ide.Composition.CompositionManager initialized in 2598 ms.
+INFO [2023-01-24 11:45:07Z]: Service MonoDevelop.Ide.TypeSystem.TypeSystemService initialized in 2772 ms.
+WARNING [2023-01-24 11:45:07Z]: FileService.UpdateDownloadedCacheFile. Unexpected status code NotFound
+INFO [2023-01-24 11:45:07Z]: Welcome Page already up-to-date.
+```
+followed by a `Critical GLib error` :-
+```
+ERROR [2023-01-24 13:26:19Z]: Critical GLib error
+MonoDevelop.Ide.Gui.GLibLogging+CriticalGtkException: GLib-Critical: Source ID 6086 was not found when attempting to remove it
+```
+
 Note that in `main/external/vs-editor-api/README.md` it states - 
 ``` 
 # WARNING! THIS BRANCH IS A STUB
